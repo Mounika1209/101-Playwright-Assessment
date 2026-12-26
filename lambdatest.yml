@@ -1,0 +1,18 @@
+build: "101 Playwright Assessment"
+name: "Playwright Assessment - Windows 10"
+framework: "playwright"
+parallelsPerPlatform: 1
+network: true
+console: true
+video: true
+visual: true
+headless: false
+playwrightConfigOptions:
+  testDir: "./tests"
+platforms:
+  - platform: "Windows 10"
+    browserName: "pw-chromium"
+    browserVersion: "latest"
+  - platform: "Windows 10"
+    browserName: "pw-firefox"
+    browserVersion: "latest"
